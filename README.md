@@ -4,35 +4,46 @@ Static landing pages for Google OAuth consent screen review.
 
 ## Purpose
 
-These two pages satisfy [Google Cloud Console](https://console.cloud.google.com/) requirements for OAuth 2.0 app configuration:
+These pages satisfy [Google Cloud Console](https://console.cloud.google.com/) requirements for OAuth 2.0 app configuration:
 
+- **App Domain** — <https://bondsonto.github.io/betting-model-static/> (main landing page)
 - **Privacy Policy** (`privacy.html`) — Discloses how user data is handled during OAuth authentication
-- **Terms of Service** (`terms.html`) — Defines the scope and limitations of the betting model application
+- **Terms of Service** (`terms.html`) — Defines the scope and limitations of the application
 
 ## Live URLs
 
-| Page | URL |
-|------|-----|
+| Resource | URL |
+|----------|-----|
+| App Domain (Landing Page) | <https://bondsonto.github.io/betting-model-static/> |
 | Privacy Policy | <https://bondsonto.github.io/betting-model-static/privacy.html> |
 | Terms of Service | <https://bondsonto.github.io/betting-model-static/terms.html> |
 
-## Usage
+## OAuth Consent Screen Setup
 
-Use these URLs in your Google Cloud Console OAuth consent screen:
+Paste these into Google Cloud Console (**APIs & Services → OAuth consent screen**):
 
-1. Navigate to **APIs & Services → OAuth consent screen**
-2. Paste the Privacy Policy URL into the designated field
-3. Paste the Terms of Service URL into the designated field
-4. Submit for review and publish your app
+1. **App Domain**: `bondsonto.github.io/betting-model-static`
+2. **Privacy Policy URL**: the Privacy Policy link above
+3. **Terms of Service URL**: the ToS link above
+4. **Support email**: your preferred contact email (optional)
+
+After filling in these fields, publish the consent screen to switch from "Testing" mode (7-day token expiry) to production (permanent tokens).
+
+## App Icon
+
+An SVG app icon is provided at:  
+`https://raw.githubusercontent.com/BondsonTo/betting-model-static/main/app-icon.svg`
+
+Download it and upload it as your **app logo** in the OAuth consent screen settings.
 
 ## Maintenance
 
-To update either page:
+To update any page:
 
 ```bash
 git pull origin main
-# Edit privacy.html or terms.html
-git add -A && git commit -m "Update policy content" && git push origin main
+# Edit the HTML file
+git add -A && git commit -m "Update content" && git push origin main
 ```
 
 GitHub Pages serves updates automatically on push.
