@@ -3,48 +3,115 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>betting-model — Sports Analytics Platform</title>
+    <title>SportPredict Analytics — Sports Betting Prediction Platform</title>
+    <meta name="description" content="SportPredict Analytics is an open-source sports betting prediction and analytics platform. We use statistical models to analyze odds, track performance, and evaluate prediction accuracy.">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #e2e8f0; min-height: 100vh; display: flex; align-items: center; justify-content: center; }
-        .container { text-align: center; max-width: 600px; padding: 2rem; }
-        .logo { width: 80px; height: 80px; background: linear-gradient(135deg, #3b82f6, #8b5cf6); border-radius: 20px; margin: 0 auto 2rem; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; font-weight: bold; color: white; }
-        h1 { font-size: 2rem; margin-bottom: .5rem; background: linear-gradient(90deg, #3b82f6, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        p.subtitle { color: #94a3b8; font-size: 1.1rem; margin-bottom: 2rem; }
-        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1.5rem; text-align: left; margin: 2rem 0; }
-        .feature { background: #1e293b; padding: 1.25rem; border-radius: 12px; border: 1px solid #334155; }
-        .feature h3 { color: #60a5fa; font-size: .95rem; margin-bottom: .4rem; }
-        .feature p { color: #94a3b8; font-size: .85rem; line-height: 1.5; }
-        .links { margin-top: 2rem; display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
-        a { background: #334155; color: #cbd5e1; padding: .6rem 1.5rem; border-radius: 8px; text-decoration: none; font-size: .9rem; transition: background .2s; }
-        a:hover { background: #3b82f6; color: white; }
+        body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; color: #1e293b; line-height: 1.7; }
+        header { background: linear-gradient(135deg, #1e3a5f 0%, #2d5aa0 100%); color: white; padding: 3rem 2rem; text-align: center; }
+        h1 { font-size: 2.2rem; margin-bottom: .5rem; }
+        .tagline { font-size: 1.15rem; opacity: .85; max-width: 600px; margin: 0 auto; }
+        nav { background: #fff; border-bottom: 1px solid #e2e8f0; padding: .75rem 2rem; text-align: center; }
+        nav a { color: #334155; margin: 0 1rem; text-decoration: none; font-size: .95rem; }
+        nav a:hover { color: #2d5aa0; }
+        main { max-width: 780px; margin: 3rem auto; padding: 0 2rem; }
+        section { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 2rem; margin-bottom: 2rem; }
+        h2 { color: #1e3a5f; font-size: 1.4rem; margin-bottom: .75rem; }
+        h3 { color: #2d5aa0; font-size: 1.1rem; margin: 1.25rem 0 .5rem; }
+        p { margin-bottom: .85rem; }
+        ul { margin: .5rem 0 .85rem 1.5rem; }
+        li { margin-bottom: .35rem; }
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; margin-top: 1rem; }
+        .feature-card { background: #f1f5f9; border-radius: 8px; padding: 1.25rem; }
+        .feature-card h3 { font-size: 1rem; margin-top: 0; color: #2d5aa0; }
+        .badges { display: flex; gap: .75rem; flex-wrap: wrap; margin-top: 1rem; }
+        .badge { background: #dcfce7; color: #166534; padding: .25rem .75rem; border-radius: 999px; font-size: .8rem; font-weight: 600; }
+        footer { text-align: center; padding: 2rem; color: #64748b; font-size: .85rem; border-top: 1px solid #e2e8f0; margin-top: 3rem; }
+        footer a { color: #2d5aa0; }
     </style>
 </head>
 <body>
-<div class="container">
-    <div class="logo">BM</div>
-    <h1>betting-model</h1>
-    <p class="subtitle">Open-source sports betting analytics and prediction models</p>
 
-    <div class="features">
-        <div class="feature">
-            <h3>Data Collection</h3>
-            <p>Automated extraction of odds, scores, and market data from major bookmakers.</p>
-        </div>
-        <div class="feature">
-            <h3>Prediction Engine</h3>
-            <p>Statistical models trained on historical performance data and market movements.</p>
-        </div>
-        <div class="feature">
-            <h3>Analytics Dashboard</h3>
-            <p>Performance tracking and model evaluation via Google Sheets integration.</p>
-        </div>
+<header>
+    <h1>SportPredict Analytics</h1>
+    <p class="tagline">Open-source sports betting prediction models, odds analysis, and performance tracking powered by statistical data science.</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+    <a href="#privacy">Privacy Policy</a>
+    <a href="#terms">Terms of Service</a>
+</nav>
+
+<main>
+
+<section id="about">
+<h2>About SportPredict Analytics</h2>
+<p>SportPredict Analytics is a sports data analytics platform that uses statistical models to analyze betting odds, predict outcomes, and track model performance. Our application focuses on providing tools for sports enthusiasts and analysts to evaluate the accuracy of prediction models against real-world results.</p>
+<p>The platform accesses your Google Drive and Google Sheets accounts to store, organize, and analyze structured data related to sports predictions, odds tracking, and performance metrics. We believe in transparency and give you full control over how your data is used.</p>
+
+<h3>Our Mission</h3>
+<p>We aim to make sports analytics more accessible by combining statistical rigor with practical tools that help users understand betting markets, evaluate model accuracy, and identify patterns in sports data.</p>
+
+<h3>Data Usage Commitment</h3>
+<p>SportPredict Analytics only accesses the Google Drive folders and Google Sheets spreadsheets you explicitly authorize. We do not access any files outside of those designated folders. No personal data is sold, shared with third parties, or used for advertising purposes. You may revoke our access to your Google accounts at any time through your Google Account settings.</p>
+
+<div class="badges">
+    <span class="badge">Open Source</span>
+    <span class="badge">No Ads</span>
+    <span class="badge">Your Data, Your Control</span>
+</div>
+</section>
+
+<section id="features">
+<h2>Key Features</h2>
+<div class="features-grid">
+    <div class="feature-card">
+        <h3>Odds Analysis</h3>
+        <p>Automated extraction and analysis of betting odds from major bookmakers, tracking line movements and market sentiment across different sports markets.</p>
     </div>
-
-    <div class="links">
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Service</a>
+    <div class="feature-card">
+        <h3>Prediction Models</h3>
+        <p>Statistical models trained on historical data to generate predictions for upcoming matches and sporting events, with confidence scoring and accuracy tracking.</p>
+    </div>
+    <div class="feature-card">
+        <h3>Performance Tracking</h3>
+        <p>Comprehensive analytics dashboard integrated with Google Sheets for tracking model performance, ROI calculations, and identifying areas for improvement.</p>
+    </div>
+    <div class="feature-card">
+        <h3>Data Visualization</h3>
+        <p>Charts and graphs generated from stored data to help identify trends, compare model predictions against actual results, and visualize market movements.</p>
     </div>
 </div>
+</section>
+
+<section id="privacy">
+<h2>Privacy &amp; Data Policy</h2>
+<p>We take your privacy seriously. This application uses Google OAuth 2.0 to securely authenticate with your Google accounts and access only the specific Google Drive folders and Google Sheets spreadsheets you designate for your sports analytics work.</p>
+<p><strong>No personal data is collected, stored, or shared beyond what is necessary for authentication.</strong> Access tokens are used solely to read from and write to your designated spreadsheets — we do not retain copies of your account credentials or any personal information you store in those sheets.</p>
+<p>For full details, please see our complete <a href="privacy.html">Privacy Policy</a>.</p>
+</section>
+
+<section id="terms">
+<h2>Terms &amp; Disclaimer</h2>
+<p>SportPredict Analytics is provided for informational and analytical purposes only. Nothing on this platform constitutes financial advice, gambling recommendations, or assurances about betting outcomes. Users are solely responsible for how they use the data and analytics produced by this application.</p>
+<p>For full details, please see our complete <a href="terms.html">Terms of Service</a>.</p>
+
+<h3>Google API Terms Compliance</h3>
+<p>This application complies fully with Google's Developer Program Policies and Terms of Service. We do not use any Google APIs for the purpose of generating, displaying, or distributing AI-generated non-consensual intimate imagery (NCII). Our platform is designed exclusively for sports data analytics and prediction model evaluation.</p>
+</section>
+
+</main>
+
+<footer>
+    <p>&copy; 2025 SportPredict Analytics. All rights reserved.</p>
+    <p>
+        <a href="privacy.html">Privacy Policy</a> &middot;
+        <a href="terms.html">Terms of Service</a> &middot;
+        <a href="https://github.com/BondsonTo/betting-model-static">GitHub Repository</a>
+    </p>
+</footer>
+
 </body>
 </html>
