@@ -1,0 +1,6 @@
+# robots.txt — Google App Engine Static Site
+User-agent: *
+Allow: /
+
+User-agent: googlebot
+Allow: /

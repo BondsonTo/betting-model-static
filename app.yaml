@@ -1,31 +1,38 @@
 # App Engine Standard — Static Site Configuration
-# Serves: SportPredict Analytics landing pages
-# Domain: betting-prediction-model.appspot.com
 runtime: python312
 
 handlers:
-# Root URL — Homepage
 - url: /$
   static_files: index.html
   upload: index.html
   http_headers:
     cache-control: public, max-age=3600
 
-# Privacy Policy page
 - url: /privacy\.html$
   static_files: privacy.html
   upload: privacy.html
   http_headers:
     cache-control: public, max-age=86400
 
-# Terms of Service page  
 - url: /terms\.html$
   static_files: terms.html
   upload: terms.html
   http_headers:
     cache-control: public, max-age=86400
 
-# App icon / branding asset
+- url: /robots\.txt$
+  static_files: robots.txt
+  upload: robots.txt
+  http_headers:
+    cache-control: public, max-age=86400
+
+- url: /sitemap\.xml$
+  static_files: sitemap.xml
+  upload: sitemap.xml
+  http_headers:
+    content-type: application/xml
+    cache-control: public, max-age=86400
+
 - url: /app-icon\.svg$
   static_files: app-icon.svg
   upload: app-icon.svg
