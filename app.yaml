@@ -1,17 +1,10 @@
-# App Engine configuration for SportPredict Analytics static site
-# Deploy to: https://betting-prediction-model.appspot.com/
-# Runtime: Python 3.12 (standard environment, always-free tier)
-# This serves all HTML pages as static content with HTTPS enforcement.
-
+# App Engine Standard — Static Site Configuration
+# Serves: SportPredict Analytics landing pages
+# Domain: betting-prediction-model.appspot.com
 runtime: python312
 
-# Enforce HTTPS for all incoming requests (required for OAuth verification)
-inbound_rules:
-- path: /.*
-  secure: always
-
 handlers:
-# Homepage — root URL (/)
+# Root URL — Homepage
 - url: /$
   static_files: index.html
   upload: index.html
@@ -32,7 +25,7 @@ handlers:
   http_headers:
     cache-control: public, max-age=86400
 
-# App icon / favicon (SVG)
+# App icon / branding asset
 - url: /app-icon\.svg$
   static_files: app-icon.svg
   upload: app-icon.svg
